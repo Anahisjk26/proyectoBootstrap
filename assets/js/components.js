@@ -15,7 +15,7 @@ $(document).ready(function() {
             $(this).prop('Counter', 0).animate({
                 Counter: $(this).data('target')
             }, {
-                duration: 90000,
+                    duration: 3000,
                 easing: 'swing',
                 step: function(now) {
                     $(this).text(Math.ceil(now));
@@ -23,7 +23,7 @@ $(document).ready(function() {
             });
         }); 
     });
-$(document).ready(function() {
+
     // Al pasar el mouse, hacemos que la card destaque un poco más
     $('.destination-card').hover(
         function() {
@@ -33,7 +33,7 @@ $(document).ready(function() {
             $(this).find('.card-body').css('background-color', '#fff');
         }
     );
-});
+
     // Carga el pie de página en el div con id "footer-placeholder"
     $("#footer-placeholder").load("assets/js/components/footer.html");
 });

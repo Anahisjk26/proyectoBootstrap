@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contactanos</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css"> 
+    <link rel="stylesheet" href="assets/css/style.css">
+
+</head>
+<body>
+    <div id="navbar-placeholder"></div>
+
+    <!-- Banner de Encabezado -->
+    <header class="bg-primary text-white text-center py-5 mb-5" style="background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('assets/img/destinos/yungas.jpg') center/cover;">
+        <div class="container py-4">
+            <h1 class="display-4 fw-bold"><i class="bi bi-envelope-paper"></i> Contactanos</h1>
+            <p class="lead mb-0">Estamos para ayudarte a planificar tu próxima aventura en Jujuy.</p>
+        </div>
+    </header>
+
+    <section class="container mb-5">
+        <div class="row g-5 justify-content-center">
+            
+            <!-- Columna de Información -->
+            <div class="col-md-5 col-lg-4">
+                <h3 class="fw-bold mb-4">Hablemos</h3>
+                <p class="text-muted mb-4">¿Tenés dudas sobre nuestros destinos o querés armar un paquete a medida? Escribinos y te responderemos a la brevedad.</p>
+                
+                <div class="d-flex align-items-center mb-4">
+                    <div class="bg-primary text-white rounded-circle d-flex align-items-center justify-content-center flex-shrink-0" style="width: 50px; height: 50px;">
+                        <i class="bi bi-geo-alt fs-4"></i>
+                    </div>
+                    <div class="ms-3">
+                        <h5 class="mb-0 fw-bold">Nuestra Oficina</h5>
+                        <p class="mb-0 text-muted">San Salvador de Jujuy, Argentina</p>
+                    </div>
+                </div>
+                
+                <div class="d-flex align-items-center mb-4">
+                    <div class="bg-primary text-white rounded-circle d-flex align-items-center justify-content-center flex-shrink-0" style="width: 50px; height: 50px;">
+                        <i class="bi bi-telephone fs-4"></i>
+                    </div>
+                    <div class="ms-3">
+                        <h5 class="mb-0 fw-bold">Teléfono</h5>
+                        <p class="mb-0 text-muted">+54 9 388 123-4567</p>
+                    </div>
+                </div>
+
+                <div class="d-flex align-items-center mb-4">
+                    <div class="bg-primary text-white rounded-circle d-flex align-items-center justify-content-center flex-shrink-0" style="width: 50px; height: 50px;">
+                        <i class="bi bi-envelope fs-4"></i>
+                    </div>
+                    <div class="ms-3">
+                        <h5 class="mb-0 fw-bold">Email</h5>
+                        <p class="mb-0 text-muted">info@jujuyturismo.com</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Columna del Formulario -->
+            <div class="col-md-7 col-lg-6">
+                <div class="shadow-lg p-4 p-md-5 rounded-4 bg-white border-top border-primary border-4">
+                    <h3 class="fw-bold mb-4 text-center">Envianos tu consulta</h3>
+                    
+                    <form id="contactForm" novalidate>
+                        <div class="mb-3">
+                            <label for="nombre" class="form-label fw-semibold">Nombre Completo</label>
+                            <input type="text" class="form-control form-control-lg bg-light" id="nombre" required pattern="[a-zA-Z\s]{3,}">
+                            <div class="invalid-feedback">Por favor, ingresá un nombre válido (mínimo 3 letras).</div>
+                        </div>
+
+                        <div class="mb-3">
+                            <label for="email" class="form-label fw-semibold">Correo Electrónico</label>
+                            <input type="email" class="form-control form-control-lg bg-light" id="email" required>
+                            <div class="invalid-feedback">Ingresá un correo electrónico válido.</div>
+                        </div>
+
+                        <div class="mb-4">
+                            <label for="mensaje" class="form-label fw-semibold">Mensaje</label>
+                            <textarea class="form-control form-control-lg bg-light" id="mensaje" rows="4" required placeholder="¿En qué podemos ayudarte?"></textarea>
+                        </div>
+
+                        <button class="btn btn-primary btn-lg w-100 fw-bold" type="submit" id="btnEnviar">
+                            <span class="spinner-border spinner-border-sm d-none me-2" id="spinner" role="status" aria-hidden="true"></span>
+                            <span id="btnText"><i class="bi bi-send-fill me-2"></i> Enviar Mensaje</span>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+<div class="modal fade" id="confirmModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+            <div class="modal-header bg-success text-white">
+                <h5 class="modal-title">¡Envío Exitoso!</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body text-center">
+                <i class="bi bi-check-circle-fill text-success display-1"></i>
+                <p class="mt-3">Tu mensaje ha sido enviado correctamente. Nos contactaremos con vos a la brevedad.</p>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div id="footer-placeholder"></div>
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script src="assets/js/components.js"></script>
+<script src="assets/js/main.js"></script>   
+
+</body>
+</html>

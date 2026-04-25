@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Precios y Paquetes - Turismo Jujuy</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css">
+</head>
+<body class="bg-light">
+    <!-- Menú de Navegación Dinámico -->
+    <div id="navbar-placeholder"></div>
+
+    <!-- Banner de Encabezado -->
+    <header class="bg-dark text-white text-center py-5 mb-5" style="background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1517411032315-54ef2cb783bb?auto=format&fit=crop&w=1920&q=80') center/cover;">
+        <div class="container py-5">
+            <h1 class="display-4 fw-bold"><i class="bi bi-tag-fill text-primary"></i> Nuestros Paquetes</h1>
+            <p class="lead mb-0">Elegí la mejor opción para tu viaje y viví Jujuy a tu manera.</p>
+        </div>
+    </header>
+
+    <main class="container mb-5">
+        <!-- Tarjetas de Precios (Paquetes) -->
+        <div class="row row-cols-1 row-cols-md-3 mb-5 text-center g-4">
+            
+            <!-- Paquete Básico -->
+            <div class="col">
+                <div class="card mb-4 rounded-4 shadow-sm h-100 destination-card border-0">
+                    <div class="card-header py-4 bg-white border-bottom-0">
+                        <h4 class="my-0 fw-bold text-muted">Escapada</h4>
+                    </div>
+                    <div class="card-body d-flex flex-column">
+                        <h1 class="card-title pricing-card-title text-primary fw-bold">$85.000<small class="text-muted fw-light fs-5">/pers</small></h1>
+                        <ul class="list-unstyled mt-4 mb-4 text-start px-3">
+                            <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i> 3 Días / 2 Noches</li>
+                            <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i> Alojamiento 3 estrellas</li>
+                            <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i> Excursión Quebrada Básica</li>
+                            <li class="mb-2 text-muted"><i class="bi bi-x-circle-fill text-danger me-2"></i> Traslados al aeropuerto</li>
+                        </ul>
+                        <button type="button" class="w-100 btn btn-lg btn-outline-primary mt-auto rounded-pill fw-bold">Consultar</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Paquete Destacado -->
+            <div class="col">
+                <div class="card mb-4 rounded-4 shadow-lg border-primary h-100 destination-card position-relative overflow-hidden">
+                    <div class="position-absolute top-0 end-0 bg-warning text-dark px-3 py-1 rounded-bottom-3 small fw-bold shadow-sm" style="margin-right: 15px;">MÁS ELEGIDO</div>
+                    <div class="card-header py-4 text-white bg-primary border-primary">
+                        <h4 class="my-0 fw-bold">Aventura Jujeña</h4>
+                    </div>
+                    <div class="card-body d-flex flex-column bg-white">
+                        <h1 class="card-title pricing-card-title text-primary fw-bold">$150.000<small class="text-muted fw-light fs-5">/pers</small></h1>
+                        <ul class="list-unstyled mt-4 mb-4 text-start px-3">
+                            <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i> 5 Días / 4 Noches</li>
+                            <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i> Alojamiento 4 estrellas</li>
+                            <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i> Quebrada + Salinas Grandes</li>
+                            <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i> Traslados in/out incluidos</li>
+                        </ul>
+                        <button type="button" class="w-100 btn btn-lg btn-primary mt-auto rounded-pill fw-bold shadow-sm">Reservar Ahora</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Paquete Premium -->
+            <div class="col">
+                <div class="card mb-4 rounded-4 shadow-sm h-100 destination-card border-0 bg-white text-dark">
+                    <div class="card-header py-4 border-bottom-0 border-secondary">
+                        <h4 class="my-0 fw-bold text-warning">Premium Total</h4>
+                    </div>
+                    <div class="card-body d-flex flex-column">
+                        <h1 class="card-title pricing-card-title text-warning fw-bold">$280.000<small class="text-light fw-light fs-5">/pers</small></h1>
+                        <ul class="list-unstyled mt-4 mb-4 text-start px-3">
+                            <li class="mb-2"><i class="bi bi-check-circle-fill text-warning me-2"></i> 7 Días / 6 Noches</li>
+                            <li class="mb-2"><i class="bi bi-check-circle-fill text-warning me-2"></i> Hotel Boutique 5 estrellas</li>
+                            <li class="mb-2"><i class="bi bi-check-circle-fill text-warning me-2"></i> Todas las excursiones VIP</li>
+                            <li class="mb-2"><i class="bi bi-check-circle-fill text-warning me-2"></i> Cenas regionales incluidas</li>
+                        </ul>
+                        <button type="button" class="w-100 btn btn-lg btn-warning mt-auto rounded-pill fw-bold text-dark">Contactar VIP</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Tabla de Excursiones Individuales con imágenes de la web y Hover de jQuery -->
+        <h3 class="mb-4 text-center fw-bold mt-5"><i class="bi bi-list-check"></i> Tarifas de Excursiones Individuales</h3>
+        <div class="table-responsive shadow-sm rounded-4 bg-white p-3">
+            <table class="table align-middle mb-0">
+                <thead class="table-light">
+                    <tr>
+                        <th scope="col" class="py-3 text-muted">Destino / Excursión</th>
+                        <th scope="col" class="py-3 text-muted">Duración</th>
+                        <th scope="col" class="py-3 text-muted">Precio</th>
+                        <th scope="col" class="py-3 text-muted text-center">Estado</th>
+                        <th scope="col" class="py-3 text-muted text-center">Reservar</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <!-- Nota: La clase "row-hover" activa el color dinámico que tienes programado en main.js -->
+                    <tr class="row-hover border-bottom">
+                        <td class="fw-semibold py-3"><img src="assets/img/destinos/humahuaca.jpg" class="rounded me-3 shadow-sm d-none d-md-inline" alt="Quebrada"> Quebrada Full Day</td>
+                        <td><i class="bi bi-clock text-primary me-1"></i> 10 hs</td>
+                        <td class="fw-bold fs-5 text-dark">$45.000</td>
+                        <td class="text-center"><span class="badge bg-success bg-opacity-10 text-success border border-success rounded-pill px-3 py-2">Disponible</span></td>
+                        <td class="text-center"><button class="btn btn-outline-primary rounded-circle" data-bs-toggle="tooltip" data-bs-placement="top" title="Añadir a reservas"><i class="bi bi-cart-plus"></i></button></td>
+                    </tr>
+                    <tr class="row-hover border-bottom">
+                        <td class="fw-semibold py-3"><img src="assets/img/destinos/salinas.jpg" class="rounded me-3 shadow-sm d-none d-md-inline" alt="Salinas"> Salinas Grandes</td>
+                        <td><i class="bi bi-clock text-primary me-1"></i> 8 hs</td>
+                        <td class="fw-bold fs-5 text-dark">$55.000</td>
+                        <td class="text-center"><span class="badge bg-danger bg-opacity-10 text-danger border border-danger rounded-pill px-3 py-2">Agotado</span></td>
+                        <td class="text-center"><button class="btn btn-outline-secondary rounded-circle" disabled><i class="bi bi-cart-x"></i></button></td>
+                    </tr>
+                    <tr class="row-hover border-bottom">
+                        <td class="fw-semibold py-3"><img src="assets/img/destinos/yungast.jpg" class="rounded me-3 shadow-sm d-none d-md-inline" alt="Yungas"> P.N. Calilegua</td>
+                        <td><i class="bi bi-clock text-primary me-1"></i> 6 hs</td>
+                        <td class="fw-bold fs-5 text-dark">$40.000</td>
+                        <td class="text-center"><span class="badge bg-success bg-opacity-10 text-success border border-success rounded-pill px-3 py-2">Disponible</span></td>
+                        <td class="text-center"><button class="btn btn-outline-primary rounded-circle" data-bs-toggle="tooltip" data-bs-placement="top" title="Añadir a reservas"><i class="bi bi-cart-plus"></i></button></td>
+                    </tr>
+                    <tr class="row-hover border-bottom">
+                        <td class="fw-semibold py-3"><img src="assets/img/destinos/humahuacaytilcara.jpg" class="rounded me-3 shadow-sm d-none d-md-inline" alt="Humahuaca"> Tilcara y Humahuaca</td>
+                        <td><i class="bi bi-clock text-primary me-1"></i> 12 hs</td>
+                        <td class="fw-bold fs-5 text-dark">$60.000</td>
+                        <td class="text-center"><span class="badge bg-success bg-opacity-10 text-success border border-success rounded-pill px-3 py-2">Disponible</span></td>
+                        <td class="text-center"><button class="btn btn-outline-primary rounded-circle" data-bs-toggle="tooltip" data-bs-placement="top" title="Añadir a reservas"><i class="bi bi-cart-plus"></i></button></td>
+                    </tr>             
+                     <tr class="row-hover">
+                        <td class="fw-semibold py-3"><img src="assets/img/destinos/laguna.jpg" class="rounded me-3 shadow-sm d-none d-md-inline" alt="Pozuelos"> Laguna de los Pozuelos</td>
+                        <td><i class="bi bi-clock text-primary me-1"></i> 10 hs</td>
+                        <td class="fw-bold fs-5 text-dark">$50.000</td>
+                        <td class="text-center"><span class="badge bg-warning bg-opacity-10 text-warning border border-warning rounded-pill px-3 py-2">Últimos lugares</span></td>
+                        <td class="text-center"><button class="btn btn-outline-primary rounded-circle" data-bs-toggle="tooltip" data-bs-placement="top" title="Añadir a reservas"><i class="bi bi-cart-plus"></i></button></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </main>
+
+    <!-- Footer Dinámico -->
+    <div id="footer-placeholder"></div>
+
+    <!-- Scripts -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/components.js"></script>
+    <script src="assets/js/main.js"></script>
+</body>
+</html>
