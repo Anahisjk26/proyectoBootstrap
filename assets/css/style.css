@@ -1,0 +1,67 @@
+/* Configuración del Sprite para Redes Sociales */
+.sprite-icon {
+    background-image: url('../img/sprite-redes.png'); /* Asegurate de crear/tener esta imagen */
+    background-repeat: no-repeat;
+    display: inline-block;
+    width: 32px;  /* Ancho del icono */
+    height: 32px; /* Alto del icono */
+    transition: transform 0.3s ease;
+}
+
+.sprite-icon:hover {
+    transform: scale(1.1); /* Efecto visual simple */
+}
+
+/* Posicionamiento según el sprite (ajustar según tu imagen) */
+.icon-facebook { background-position: 0 0; }
+.icon-instagram { background-position: -32px 0; }
+.icon-twitter { background-position: -64px 0; }
+
+/* Contenedor para evitar que la imagen se salga de la card al crecer */
+.overflow-hidden {
+    overflow: hidden;
+}
+
+/* Transición suave para la imagen */
+.img-zoom {
+    transition: transform 0.5s ease;
+}
+
+/* Efecto hover con CSS */
+.destination-card:hover .img-zoom {
+    transform: scale(1.1);
+}
+
+.destination-card {
+    transition: box-shadow 0.3s ease;
+}
+
+.destination-card:hover {
+    box-shadow: 0 10px 20px rgba(0,0,0,0.15) !important;
+}
+.italic {
+    font-style: italic;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+#carouselTestimonios .carousel-item {
+    min-height: 200px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+/* zoom */
+.img-zoom {
+    transition: transform 0.5s ease; /* Transición suave */
+}
+
+/* Esta clase la pondrá y quitará jQuery */
+.zoom-active {
+    transform: scale(1.2);
+}
+
+.overflow-hidden {
+    overflow: hidden; /* Importante para que la imagen no tape la card */
+}
