@@ -47,6 +47,11 @@
 
 #carouselTestimonios .carousel-item {
     min-height: 200px;
+}
+
+#carouselTestimonios .carousel-item.active,
+#carouselTestimonios .carousel-item-next,
+#carouselTestimonios .carousel-item-prev {
     display: flex;
     flex-direction: column;
     justify-content: center;
